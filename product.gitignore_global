@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>"Бідний Студент" - Дешевий інтернет магазин</title>
+
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        font-family:  'Serif', Times New Roman, Georgia, Baskerville, Garamond, Rockwell;
+    }
+
+    body {
+        background-color: #f5fae1;
+        color: #896c6c;
+        line-height: 1.6;
+    }
+    header {
+        background-color: #e5beb5;
+        color: #896c6c;
+    }
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    <main>
+    </style>
+    </head>
+    <body>
+        <header>
+            <div>
+                <nav>
+                    <ul>
+                        <li><a href="internetsite.html">Головна</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="product.html">Товари</a></li>
+                        <li><a href="contacts0.html">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <h1>Ласкаво просимо до Бідного Студента</h1>
+
+        <p>Товари, які по кишені навіть бідному студенту без стипендії</p>
+            <div>
+                <section>
+                    <img src="    c:\Users\Sasha\Desktop\image\nutella-1.jpg" alt="Хліб з нутелою" weidth="1400" height="1600">
+                    <h2><strong>[ЛІМІТОВАНИЙ ТОВАР]</strong> Хліб з нутелою</h2>
+                    <p>50 грн</p>
+                    <h2><strong>КУПИТИ</strong></h2>
+            </div>
+        </section>
+        </main>
+        <footer>
+            <p>Всі права і товари належать лише наша.компанія.inc.</p>
+            <p>Щоб звє'язатися з нами пишіть на пошту <a href="mailto:JoeBiden@gmail.com"</a></p>
+            </footer>
+    </body>
+    </html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>"Бідний Студент" - Дешевий інтернет магазин</title>
+
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        font-family:  'Serif', Times New Roman, Georgia, Baskerville, Garamond, Rockwell;
+    }
+
+    body {
+        background-color: #f5fae1;
+        color: #896c6c;
+        line-height: 1.6;
+    }
+    header {
+        background-color: #e5beb5;
+        color: #896c6c;
+    }
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+<main>
+    </style>
+    </head>
+    <body>
+        <header>
+            <div>
+                <nav>
+                    <ul>
+                        <li><a href="internetsite.html">Головна</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="product.html">Товари</a></li>
+                        <li><a href="contacts0.html">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <h1>Ласкаво просимо до Бідного Студента</h1>
+
+        <p>Товари, які по кишені навіть бідному студенту без стипендії</p>
+        <section>
+        <h2>Чому обирають нас?</h2>
+        <article>
+        <h3>Економія</h3>
+        <ul>
+            <p>Не всі народилися багатими</p>
+            <p>Не всі виросли багатими</p>
+            <p>Не всі є багатими</p>
+            <p>Не всі стануть багатими</p>
+        </ul>
+        </article>
+        <article>
+        <h3>Швидка доствка</h3>
+        <p>Доставляємо товар як тільки ви його замовили (якщо ви в живу на касі купляєте)</p>
+        </article>
+        <article>
+        <h3>Консультація</h3>
+        <p>В нас є ваканція на консультанта 8000 гривень в місяць, 40 робочих годин на тиждень, субота і неділя вихідний</p>
+        </article>
+        </section>
+        <section>
+            <h2>Популярні товари</h2>
+            <div>
+                <section>
+                    <img src="    c:\Users\Sasha\Desktop\image\nutella-1.jpg" alt="Хліб з нутелою" weidth="400" height="600">
+                    <h3><strong>[ЛІМІТОВАНИЙ ТОВАР]</strong> Хліб з нутелою</h3>
+                    <p>50 грн</p>
+                </section>
+                <section>
+                    <img src="c:\Users\Sasha\Desktop\image\d2dab6be985542d1.jpg" alt="Хліб з маслом" weidth="400" height="600">
+                    <h3>Хліб з маслом</h3>
+                    <p>12 грн</p>
+                </section>
+                <section>
+                    <img src="c:\Users\Sasha\Desktop\image\36f7914582373eee1c8ac9fe3a9f43c9-Copy.jpg" alt="Хліб з сиром" weidth="400" height="600">
+                    <h3>Хліб з сиром</h3>
+                    <p>17 грн</p>
+                </section>
+                <section>
+                    <img src="c:\Users\Sasha\Desktop\image\prev-90836-558755906340844836994646632085874811076608n.jpg" alt="Хліб з ковбасою" weidth="400" height="600">
+                    <h3>Хліб з ковбасою</h3>
+                    <p>20 грн</p>
+                </section>
+            </div>
+        </section>
+        </main>
+        <footer>
+            <p>Всі права і товари належать лише наша.компанія.inc.</p>
+            <p>Щоб звє'язатися з нами пишіть на пошту <a href="mailto:JoeBiden@gmail.com"</a></p>
+            </footer>
+    </body>
+    </html>
